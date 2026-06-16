@@ -1,2 +1,16 @@
 {
+    "Assets": {
+        "Name Here": {
+            "IDs": [1234567, 12345678],
+            "Groups": [123455890],
+            "UniverseIDs": [0],
+            "Versions": [
+                "1.00.01",
+                "1.00.02"
+            ]
+        }
+    },
+    "Blacklist": {
+        "123456": "Reason"
+    }
 }
