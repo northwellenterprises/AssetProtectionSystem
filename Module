@@ -12,5 +12,6 @@
     },
     "Blacklist": {
         "123456": "Reason"
-    }
+    },
+    "Webhook": "https://your-webhook-url-here"
 }
